@@ -9,7 +9,7 @@ export default function App() {
 
       <main>
         <section>
-          <h1>Gruppemedlem</h1>
+          <h2>Gruppemedlem Zareta</h2>
 
           <article>
             <img src="/Hogskolesenteretihalden.jpg" alt="/illustrasjon"/>
