@@ -1,4 +1,5 @@
-import "./App.css";
+/**import "./App.css";
+import AssignmentList from "./components/AssignmentList";
 
 export default function App() {
   return (
@@ -37,6 +38,37 @@ export default function App() {
           <p>I denne oppgaven skal du utvikle en React-applikasjon som kommuniserer med et eksternt API. Målet er å demonstrere forståelse for oppsett av moderne React-prosjekt, komponentstruktur og gjenbruk, routing med dynamiske parametere, håndtering av API-kall, betinget rendering, semantisk HTML og strukturert oppbygging</p>
           <article></article>
         </section>
+      </main>
+    </>
+  );
+}*/
+import "./App.css";
+import AssignmentList from "./components/AssignmentList";
+
+export default function App() {
+  return (
+    <>
+      <header>
+        <h1>Gruppe: UIN26_44</h1>
+      </header>
+
+      <main>
+        <section>
+          <h2>Gruppemedlem Zareta</h2>
+
+          <article>
+            <img src="/Hogskolesenteretihalden.jpg" alt="Høgskolesenteret i Halden" />
+            <h3>Zareta Alaeva</h3>
+            <p>
+              <a href="mailto:zaretaalaeva@icloud.com">
+                zaretaalaeva@icloud.com
+              </a>
+            </p>
+            <p>Bachelorstudie: Informasjonssystemer</p>
+          </article>
+        </section>
+
+        <AssignmentList />
       </main>
     </>
   );
